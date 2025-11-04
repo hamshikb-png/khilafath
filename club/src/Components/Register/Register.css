@@ -1,0 +1,49 @@
+
+
+.regform {
+ width: 370px;
+  margin: auto;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: white;
+  margin-top: 50px;
+ 
+border: 1px solid rgb(1, 1, 15);
+box-shadow: inset;
+}
+
+
+.regform input {
+display: block;
+padding: 10px;
+  margin: 20px ;
+border: none;
+  width:300px;
+  border-bottom: 1px solid black;;
+}
+.regform button {
+    color: black;
+    background-color:white;
+    border-radius: 10px;
+    margin-left: 150px;
+    width: 100px;
+    padding: 10px;
+    cursor: pointer;
+}
+.regform h2 {
+    font-size: 30px;
+    text-align: center;
+    color:black;
+}
+
+.login-link{
+  color: #eb0c0c;   
+  text-decoration: none; 
+}
+
+.regform p{
+
+  margin-left: 50px;
+}
+
+

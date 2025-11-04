@@ -1,0 +1,93 @@
+body {
+    background-color:white;
+    
+}
+
+
+
+.header{
+    height: 60vw;
+    margin: 0px auto;
+    background: url('../../assets/images/bgg.jpg');
+     background-size:cover;
+  position: relative;
+   animation: fadeIn 9s;
+
+   
+}
+
+.header-contents{
+position: absolute;
+display: flex;
+flex-direction: column;
+align-items: start;
+gap: 1.5vw;
+max-width: 600px;
+bottom: 10%;
+left: 6vw;
+padding: 2vw;
+animation: fadeIn 3s;
+   
+}
+
+
+.header-contents  h2{
+    font-weight: 400;
+ 
+    font-size: max(3.5vw,18px);
+    margin-bottom:500px;
+    color: white;
+
+}
+
+
+
+.header-contents button{
+    border: none;
+    color:blue;
+    font-weight: 500;
+    padding: 1vw 2.3vw;
+    background-color:white;
+    font-size: max(1vw,13px);
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+
+.header-contents button:hover {
+  background: #8c94e9;
+}
+
+
+
+.header-contents h2 {
+  font-weight: 400;
+  font-size: max(3.5vw, 20px);
+  margin-bottom: 3rem;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Small screens (mobiles) */
+@media screen and (max-width: 600px) {
+  .header-contents h2 {
+    font-size: 18px;
+    margin-bottom: 2rem;
+  }
+}
+
+/* Medium screens (tablets) */
+@media screen and (min-width: 601px) and (max-width: 1024px) {
+  .header-contents h2 {
+    font-size: 24px;
+    margin-bottom: 2.5rem;
+  }
+}
+
+/* Large screens (desktops) */
+@media screen and (min-width: 1025px) {
+  .header-contents h2 {
+    font-size: 3.5vw; /* scales with viewport */
+    margin-bottom: 3rem;
+  }
+}

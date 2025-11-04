@@ -1,0 +1,42 @@
+.events {
+  height: 100vh; /* Full screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e5e7ee, #f2f1f5, #ededf2, #efeff2);
+  background-size: 400% 400%;
+  animation: gradientBG 8s ease infinite;
+  text-align: center;
+}
+
+.events h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color:rgb(28, 3, 142);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  animation: fadeIn 2s ease-in-out infinite alternate;
+}
+
+/* Gradient animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Text animation */
+@keyframes fadeIn {
+  from { opacity: 0.5; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+
+ @media screen and (max-width: 768px) {
+  .events {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 8px;
+  }
+  
+ }
